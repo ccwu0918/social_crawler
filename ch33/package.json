@@ -13,7 +13,7 @@
   "author": "dean lin",
   "license": "MIT",
   "dependencies": {
-    "axios": "^0.21.1",
+    "axios": "^0.30.2",
     "dateformat": "^4.5.1",
     "dotenv": "^8.2.0",
     "form-data": "^4.0.0",
